@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Morin — Restaurant gastronomique français</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#" class="brand">
+        <span class="brand-mark">M</span>
+        <span class="brand-name">Maison Morin</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#menu">Le Menu</a></li>
+        <li><a href="#histoire">Notre Histoire</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#reservation" class="nav-cta">Réserver</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=80" alt="Salle à manger feutrée de la Maison Morin" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content container">
+        <p class="eyebrow">Depuis 1924 — Paris</p>
+        <h1 class="hero-title">
+          L'art de la table,<br />
+          <em>cultivé à la française.</em>
+        </h1>
+        <p class="hero-lede">
+          Une table d'exception où les produits du terroir rencontrent la précision du geste. Chaque assiette est une lettre d'amour à la cuisine française, écrite à quatre mains par le chef Antoine Morin et sa brigade.
+        </p>
+        <div class="hero-actions">
+          <a href="#reservation" class="btn btn-primary">Réserver une table</a>
+          <a href="#menu" class="btn btn-ghost">Découvrir le menu</a>
+        </div>
+      </div>
+      <div class="hero-meta container">
+        <div><span class="meta-label">Étoile</span><span class="meta-value">★ ★</span></div>
+        <div><span class="meta-label">Service</span><span class="meta-value">Midi & Soir</span></div>
+        <div><span class="meta-label">Quartier</span><span class="meta-value">Saint-Germain</span></div>
+      </div>
+    </section>
+
+    <section id="histoire" class="editorial container">
+      <div class="editorial-grid">
+        <div class="editorial-text">
+          <p class="eyebrow">Chapitre I</p>
+          <h2>Une maison,<br /><em>une mémoire.</em></h2>
+          <p>
+            Quatre générations veillent sur la cheminée de la Maison Morin. De la cuisine de grand-mère Léonie aux fourneaux d'Antoine, c'est une même obsession qui nous anime&nbsp;: faire de chaque dîner un souvenir précis, intime, vivant.
+          </p>
+          <p class="signature">— Antoine Morin, Chef</p>
+        </div>
+        <figure class="editorial-figure">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=1200&q=80" alt="Détail de service en cuisine" />
+          <figcaption>Le passe, 19h47.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Carte de saison</p>
+          <h2 class="section-title">Trois plats <em>signatures</em></h2>
+          <p class="section-lede">Sélection du chef, renouvelée au gré des marchés et des saisons.</p>
+        </header>
+
+        <div class="dishes">
+          <article class="dish">
+            <div class="dish-media">
+              <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=900&q=80" alt="Velouté de châtaigne" />
+            </div>
+            <div class="dish-body">
+              <p class="dish-number">01 — Entrée</p>
+              <h3 class="dish-name">Velouté de châtaigne</h3>
+              <p class="dish-desc">Châtaignes des Cévennes, cèpes rôtis, crème fumée au bois de hêtre, huile de noisette du Périgord.</p>
+              <p class="dish-price">38 €</p>
+            </div>
+          </article>
+
+          <article class="dish dish--featured">
+            <div class="dish-media">
+              <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=900&q=80" alt="Canard de Challans rôti" />
+            </div>
+            <div class="dish-body">
+              <p class="dish-number">02 — Plat</p>
+              <h3 class="dish-name">Canard de Challans</h3>
+              <p class="dish-desc">Rôti à la broche, jus corsé au poivre de Sichuan, navets glacés au miel de châtaignier, sarrasin torréfié.</p>
+              <p class="dish-price">62 €</p>
+            </div>
+          </article>
+
+          <article class="dish">
+            <div class="dish-media">
+              <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=80" alt="Soufflé Grand Marnier" />
+            </div>
+            <div class="dish-body">
+              <p class="dish-number">03 — Dessert</p>
+              <h3 class="dish-name">Soufflé Grand Marnier</h3>
+              <p class="dish-desc">Recette 1924, zestes d'orange amère confits, sorbet cacao Pérou 75%, biscuit cuiller maison.</p>
+              <p class="dish-price">28 €</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="reservation" class="reserve">
+      <div class="container reserve-inner">
+        <p class="eyebrow light">Réservation</p>
+        <h2>Une soirée vous attend.</h2>
+        <p class="reserve-lede">Les tables se réservent un mois à l'avance. Pour les demandes particulières, écrivez-nous à <a href="mailto:contact@maisonmorin.fr">contact@maisonmorin.fr</a>.</p>
+        <a href="#" class="btn btn-primary btn-lg">Réserver une table</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-mark large">M</span>
+        <p class="footer-tagline">Maison Morin<br /><em>Restaurant gastronomique</em></p>
+      </div>
+      <div>
+        <p class="footer-label">Adresse</p>
+        <address>
+          14, rue de Verneuil<br />
+          75007 Paris, France<br />
+          +33 1 42 60 18 24
+        </address>
+      </div>
+      <div>
+        <p class="footer-label">Horaires</p>
+        <ul class="hours">
+          <li><span>Mardi — Vendredi</span><span>12h — 14h · 19h — 22h30</span></li>
+          <li><span>Samedi</span><span>19h — 23h</span></li>
+          <li><span>Dimanche & Lundi</span><span>Fermé</span></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-label">Suivez-nous</p>
+        <ul class="socials">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Le Fooding</a></li>
+          <li><a href="#">Michelin Guide</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Maison Morin — Tous droits réservés.</p>
+      <p>Mentions légales · Confidentialité</p>
+    </div>
+  </footer>
+</body>
+</html>
